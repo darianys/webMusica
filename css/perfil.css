@@ -41,7 +41,7 @@ main {
     width: 136px;
     height: 136px;
     padding: 6px;
-    object-fit: contain;
+    object-fit: cover;
 }
 
 /** BOTÓN */
